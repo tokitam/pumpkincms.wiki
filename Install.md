@@ -22,6 +22,7 @@ $ cat sql | mysql -uxxxx -p xxxxxxxx pumpkincmsdb
 
 $ cd ../..
 $ php external/input_admin_user.php
+   [ execute insert sql ]
 
 Please look pumpkincms dir in the browser!*
 ```
