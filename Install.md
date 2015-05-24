@@ -1,4 +1,4 @@
-__# Install PumpkinCMS
+# Install PumpkinCMS
 
 Requreied
 - apache httpd / enginx, rewirte module
