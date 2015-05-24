@@ -1,4 +1,10 @@
-* Install PumpkinCMS
+# Install PumpkinCMS
+
+Requreied
+- apache httpd / enginx
+- PHP 5.3 or lator
+- MySQL 5.0 or lator / PostgreSQL / SQLite 3
+
 
 ```
 $ git clone https://github.com/tokitam/pumpkincms.git
@@ -12,5 +18,5 @@ $ mysqladmin create pumpkincmsdb -uxxxx -p --default-character-set=utf8
 Enter password:
 $ cat sql | mysql -uxxxx -p xxxxxxxx pumpkincmsdb
 
-Please look pumpkincms dir in the browser!
+Please look pumpkincms dir in the browser!*
 ```
