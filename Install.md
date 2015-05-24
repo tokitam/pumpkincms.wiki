@@ -13,6 +13,7 @@ $ chmod 777 app/cache app/log app/upload
 $ cd app/config
 $ cp config.sample.php config.php
 $ cp define.sample.php define.php
+   [ edit config.php ]
 $ cd ../..
 
 $ mysqladmin create pumpkincmsdb -uxxxx -p --default-character-set=utf8
@@ -21,6 +22,7 @@ $ cat sql | mysql -uxxxx -p xxxxxxxx pumpkincmsdb
 
 $ cd ../..
 $ php external/input_admin_user.php
+
 
 ```
  ===================
@@ -36,6 +38,7 @@ INSERT INTO  `xzqb_user_user` (  `id` , `site_id` , `name` , `password` ,`email`
 -----------------
 
 ```
+
 
 Please look pumpkincms dir in the browser!*
 ```
