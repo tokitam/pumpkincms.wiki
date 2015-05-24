@@ -22,9 +22,9 @@ $ cat sql | mysql -uxxxx -p xxxxxxxx pumpkincmsdb
 $ cd ../..
 $ php external/input_admin_user.php
 ```
-===================
-Welcome PumpkinCMS!
-===================
+ ===================
+ Welcome PumpkinCMS!
+ ===================
 
 ADMIN MAIL:yamada@example.com
 ADMIN ID:yamada
