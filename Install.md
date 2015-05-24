@@ -20,3 +20,22 @@ $ cat sql | mysql -uxxxx -p xxxxxxxx pumpkincmsdb
 
 Please look pumpkincms dir in the browser!*
 ```
+
+
+```
+pumpkincms
+|--LICENSE
+|--README.md
+|--app
+|  |--cache  [777]
+|  |--config
+|  |--layout
+|  |--log    [777]
+|  |--module
+|  |--upload [777]
+|--external
+|--public
+|  |--image  [777]
+|--resource
+|--system
+```
