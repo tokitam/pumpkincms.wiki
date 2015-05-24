@@ -22,6 +22,7 @@ Please look pumpkincms dir in the browser!*
 ```
 
 
+tree
 ```
 pumpkincms
 |--LICENSE
