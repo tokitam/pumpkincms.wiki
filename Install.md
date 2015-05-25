@@ -12,7 +12,7 @@ $ cd pumpkincms
 $ chmod 777 app/cache app/log app/upload public/image
 $ cd app/config
 $ cp config.sample.php config.php
-$ cp define.sample.php define.php
+$ cp default.sample.php default.php
    [ edit config.php ]
 $ cd ../..
 
