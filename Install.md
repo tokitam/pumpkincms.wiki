@@ -20,7 +20,6 @@ $ mysqladmin create pumpkincmsdb -uxxxx -p --default-character-set=utf8
 Enter password:
 $ cat resource/sql/mysql.sql | mysql -uxxxx -p xxxxxxxx pumpkincmsdb
 
-$ cd ../..
 $ php external/input_admin_user.php
    [ execute insert sql ]
 
