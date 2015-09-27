@@ -2,7 +2,7 @@
 
 Requried
 - apache httpd / enginx, rewirte module
-- PHP 5.3.7 or lator, GD library
+- PHP 5.3.7 or lator, GD library, mbsting
 - MySQL 5.0 or lator / PostgreSQL / SQLite 3
 
 
