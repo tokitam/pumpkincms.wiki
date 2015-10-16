@@ -1,7 +1,7 @@
 # Install PumpkinCMS
 
 Requried
-- apache httpd / enginx, rewirte module
+- apache httpd / nginx, rewirte module
 - PHP 5.3.7 or lator, GD library, mbsting
 - MySQL 5.0 or lator / PostgreSQL / SQLite 3
 
