@@ -35,7 +35,6 @@ pumpkincms
 |--app
 |  |--cache  [777]
 |  |--config
-|  |--layout
 |  |--log    [777]
 |  |--module
 |  |--upload [777]
