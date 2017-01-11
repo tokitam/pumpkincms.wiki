@@ -8,9 +8,9 @@ F-15は、アメリカ合衆国の<a rel="tooltip" data-toggle="tooltip" data-pl
 ### scaffold で使われるテンプレートを変更する
 
 module/モジュール名/form/form_config.php の定義に追加。
-
+```
 'list_php' => 'ファイル名', // 一覧表示を変える
 'form_php' => 'ファイル名', // 追加・更新のフォームを変える
 'detail_php' => 'ファイル名', // 詳細表示・削除確認画面を変える
-
+```
 
